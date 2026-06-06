@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robert | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ═══════════════════════════════════
+        SITE HEADER & NAV
+    ═══════════════════════════════════ -->
+    <header>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#work">Work</a>
+        <a href="#training">Training</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ═══════════════════════════════════
+        MAIN CONTENT
+    ═══════════════════════════════════ -->
+    <main>
+      <!-- ═══════════════════════════════════
+          HERO SECTION
+      ═══════════════════════════════════ -->
+      <section id="home" aria-label="Hero">
+        <div class="hero-inner">
+          <div class="hero-portrait-wrap">
+            <!-- Portrait Image -->
+            <img
+              class="hero-portrait"
+              src="./assets/imgs/my-picture.jpg"
+              alt="Robert's Image"
+            />
+
+            <!-- Badge: Top Left — HTML5 -->
+            <div
+              class="hero-badge hero-badge-tl"
+              aria-hidden="true"
+              title="HTML5"
+            >
+              <img
+                src="./assets/imgs/html5.svg"
+                alt="HTML5 icon"
+                class="badge-icon"
+              />
+            </div>
+
+            <!-- Badge: Top Right — CSS3 -->
+            <div
+              class="hero-badge hero-badge-tr"
+              aria-hidden="true"
+              title="CSS3"
+            >
+              <img
+                src="./assets/imgs/css3.svg"
+                alt="CSS3 icon"
+                class="badge-icon"
+              />
+            </div>
+
+            <!-- Badge: Middle Left — JavaScript -->
+            <div
+              class="hero-badge hero-badge-ml"
+              aria-hidden="true"
+              title="JavaScript"
+            >
+              <img
+                src="./assets/imgs/javascript.svg"
+                alt="JavaScript icon"
+                class="badge-icon"
+              />
+            </div>
+
+            <!-- Badge: Middle Right — Tailwind -->
+            <div
+              class="hero-badge hero-badge-mr"
+              aria-hidden="true"
+              title="Tailwind"
+            >
+              <img
+                src="./assets/imgs/tailwind.svg"
+                alt="Tailwind CSS icon"
+                class="badge-icon"
+              />
+            </div>
+
+            <!-- Badge: Bottom Left — React -->
+            <div
+              class="hero-badge hero-badge-bl"
+              aria-hidden="true"
+              title="React"
+            >
+              <img src="./assets/imgs/react.svg" alt="React icon" />
+            </div>
+
+            <!-- Badge: Bottom Right — Next.js -->
+            <div
+              class="hero-badge hero-badge-br"
+              aria-hidden="true"
+              title="Next.js"
+            >
+              <img src="./assets/imgs/next.js.svg" alt="Next.js icon" />
+            </div>
+          </div>
+
+          <!-- Hero Headline -->
+          <h1 class="hero-title">Meet <em class="hero-name">Robert</em></h1>
+
+          <!-- Hero Subtitle -->
+          <p class="hero-subtitle">Frontend Developer</p>
+
+          <!-- CTA Button -->
+          <a href="#work" class="btn-primary">
+            View my work
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+
+          <!-- Scroll Indicator -->
+          <div class="hero-scroll-hint" aria-hidden="true">
+            <span></span>
+            Scroll
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════
+          FEATURES SECTION
+      ═══════════════════════════════════ -->
+      <section id="features" aria-label="Features">
+        <div class="container">
+          <!-- Section Header -->
+          <div class="features-header reveal">
+            <span class="features-eyebrow">Get to know me</span>
+            <h2 class="features-title">
+              A little about <em class="features-title-em">who I am</em>
+            </h2>
+          </div>
+
+          <!-- Three Cards Grid -->
+          <div class="features-grid">
+            <!-- Card 1: About Me -->
+            <article class="feature-card reveal reveal-delay-1">
+              <div class="feature-card-number">01</div>
+              <h3 class="feature-card-title">About Me</h3>
+              <p class="feature-card-text">
+                An aspiring Full-Stack Developer passionate about building
+                modern, responsive, and user-focused web applications. I
+                continuously learn new technologies and best practices to create
+                efficient and scalable solutions.
+              </p>
+              <a href="#contact" class="feature-card-link">
+                Say hello
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <!-- Card 2: Why Me -->
+            <article
+              class="feature-card feature-card--accent reveal reveal-delay-2"
+            >
+              <div class="feature-card-number">02</div>
+              <h3 class="feature-card-title">Why Me</h3>
+              <p class="feature-card-text">
+                I value professionalism, strong time management, and clear
+                communication. I'm committed to delivering high-quality work,
+                staying organized, and maintaining a reliable workflow from
+                start to finish.
+              </p>
+              <a href="#work" class="feature-card-link">
+                See my work
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <!-- Card 3: What I Offer -->
+            <article class="feature-card reveal reveal-delay-3">
+              <div class="feature-card-number">03</div>
+              <h3 class="feature-card-title">What I Offer</h3>
+              <p class="feature-card-text">
+                Modern web development, responsive design, clean code, and a
+                commitment to continuous improvement.
+              </p>
+              <a href="#training" class="feature-card-link">
+                My skills
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <!-- /features-grid -->
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════
+          WORK SECTION
+      ═══════════════════════════════════ -->
+      <section id="work" class="section-placeholder" aria-label="Work">
+        <p>✦ Work — coming next</p>
+      </section>
+
+      <!-- ═══════════════════════════════════
+          TRAINING SECTION
+      ═══════════════════════════════════ -->
+      <section id="training" aria-label="Training">
+        <div class="container">
+          <div class="features-header reveal">
+            <span class="features-eyebrow">Starting June 7th</span>
+            <h2 class="features-title">
+              Upcoming <em class="features-title-em">Internship</em>
+            </h2>
+          </div>
+
+          <div class="training-grid">
+            <article
+              class="feature-card feature-card--accent reveal reveal-delay-1 training-main-card"
+            >
+              <div class="training-main-content">
+                <div class="feature-card-number">The Company</div>
+                <h3 class="feature-card-title">The Reel Recipe</h3>
+                <p class="feature-card-text">
+                  The Reel Recipe is a creative content and digital marketing
+                  agency specializing in viral content creation, UGC
+                  (User-Generated Content), and media buying. The company helps
+                  brands grow their online presence through storytelling,
+                  engaging social media content, and performance-driven
+                  marketing strategies. It has worked with a variety of brands
+                  and generated billions of views across digital platforms.
+                </p>
+
+                <div class="training-links">
+                  <a
+                    href="https://thereelrecipe.com/"
+                    target="_blank"
+                    rel="noopener"
+                    class="social-btn"
+                  >
+                    <i class="fa-solid fa-globe" aria-hidden="true"></i> Website
+                  </a>
+                  <a
+                    href="https://www.instagram.com/thereelrecipe"
+                    target="_blank"
+                    rel="noopener"
+                    class="social-btn"
+                  >
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    Instagram
+                  </a>
+                  <a
+                    href="https://www.tiktok.com/@thereelrecipe"
+                    target="_blank"
+                    rel="noopener"
+                    class="social-btn"
+                  >
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                    TikTok
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-2">
+              <div class="feature-card-number">
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+              </div>
+              <h3 class="feature-card-title">Incredibly Excited</h3>
+              <p class="feature-card-text">
+                I am thrilled to collaborate with such a talented team. This is
+                a massive opportunity to absorb industry knowledge, write
+                production-level code, and push my technical boundaries.
+              </p>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-3">
+              <div class="feature-card-number">
+                <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              </div>
+              <h3 class="feature-card-title">Giving It My All</h3>
+              <p class="feature-card-text">
+                I am bringing 100% of my energy and dedication from day one. I
+                am ready to tackle complex challenges head-on and contribute
+                meaningfully to their projects.
+              </p>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-4">
+              <div class="feature-card-number">
+                <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+              </div>
+              <h3 class="feature-card-title">Continuous Growth</h3>
+              <p class="feature-card-text">
+                My focus is on rapid adaptation and continuous improvement. I am
+                eager to embrace feedback, master new workflows, and elevate my
+                development standards.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════
+          CONTACT SECTION
+      ═══════════════════════════════════ -->
+      <section id="contact" aria-label="Contact">
+        <div class="contact-marquee-wrapper" aria-hidden="true">
+          <div class="contact-marquee">
+            <span
+              >LET'S BUILD SOMETHING GREAT <i class="fa-solid fa-star"></i> HAVE
+              AN IDEA? <i class="fa-solid fa-star"></i
+            ></span>
+            <span
+              >LET'S BUILD SOMETHING GREAT <i class="fa-solid fa-star"></i> HAVE
+              AN IDEA? <i class="fa-solid fa-star"></i
+            ></span>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="contact-content reveal">
+            <h2 class="contact-heading">Ready to start?</h2>
+            <p class="contact-text">
+              Drop me a line and let's turn your ideas into a seamless digital
+              experience.
+            </p>
+
+            <a href="mailto:rokhalaf.fe@gmail.com" class="contact-email-btn">
+              <span class="email-text">Mail Me Now!</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══════════════════════════════════
+          FOOTER SECTION
+      ═══════════════════════════════════ -->
+    <footer class="site-footer" aria-label="Site Footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">© 2026 Robert. All rights reserved.</div>
+
+          <div class="footer-socials">
+            <a
+              href="https://www.linkedin.com/in/robert-khalaf-372526414/"
+              aria-label="LinkedIn"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+            <a
+              href="https://github.com/robert-khalaf?tab=repositories"
+              aria-label="GitHub"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+          </div>
+
+          <a href="#home" class="back-to-top">
+            Back to top <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════
+        SCROLL REVEAL SCRIPT
+    ═══════════════════════════════════ -->
+    <script>
+      const revealEls = document.querySelectorAll(".reveal");
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("revealed");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+      revealEls.forEach((el) => revealObserver.observe(el));
+    </script>
+
+    <!-- ═══════════════════════════════════
+        NAV ACTIVE STATE SCRIPT
+    ═══════════════════════════════════ -->
+    <script>
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll("nav a");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              navLinks.forEach((link) => {
+                link.classList.toggle(
+                  "active",
+                  link.getAttribute("href") === "#" + id,
+                );
+              });
+            }
+          });
+        },
+        { threshold: 0.5 },
+      );
+
+      sections.forEach((section) => observer.observe(section));
+    </script>
+  </body>
+</html>
